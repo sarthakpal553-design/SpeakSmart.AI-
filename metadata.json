@@ -1,0 +1,6 @@
+{
+  "name": "AI English Coach",
+  "description": "An AI-powered English speaking practice app for Indian students and job seekers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
